@@ -161,6 +161,8 @@ That runs the Worker tests, the extension tests and `scripts/test-security.mjs`,
 
 **Jen Soltys**. I build small apps that fix everyday annoyances at **[Jen Built It](https://jenbuiltit.com)** and write about building with AI at **[jen8n.com](https://jen8n.com)**.
 
+If Tab Organizer helps you, a ⭐ on this repo is the best way to say so.
+
 ## Contributing
 
 Bug reports and ideas are welcome in [Issues](../../issues). I'm not taking pull requests right now. You're free to fork it and make it yours under the license below. See [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md) and the [code of conduct](CODE_OF_CONDUCT.md).
